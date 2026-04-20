@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="120" fill="#2563EB"/>
+  <rect x="112" y="128" width="200" height="256" rx="16" fill="white" opacity="0.15"/>
+  <rect x="128" y="144" width="168" height="224" rx="12" fill="white" opacity="0.9"/>
+  <rect x="144" y="192" width="136" height="56" rx="8" fill="#2563EB"/>
+  <rect x="312" y="160" width="32" height="96" rx="8" fill="white" opacity="0.9"/>
+  <rect x="312" y="248" width="48" height="16" rx="6" fill="white" opacity="0.7"/>
+  <circle cx="336" cy="280" r="20" fill="#2563EB" stroke="white" stroke-width="6"/>
+  <rect x="152" y="200" width="120" height="8" rx="4" fill="white"/>
+  <rect x="152" y="216" width="80" height="8" rx="4" fill="white" opacity="0.7"/>
+  <rect x="144" y="296" width="136" height="56" rx="8" fill="#DBEAFE"/>
+  <text x="212" y="336" font-family="Arial,sans-serif" font-weight="bold" font-size="36" text-anchor="middle" fill="#2563EB">₹</text>
+</svg>
